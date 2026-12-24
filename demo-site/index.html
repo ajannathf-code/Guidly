@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brightgrid Power | Customer Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12315A;--amber:#F2A900;--bg:#F3F6FA;--ink:#14213D;--line:#D5DEEA;--green:#1F8A4C}
+*{box-sizing:border-box}body{margin:0;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:18px}
+header{background:var(--navy);color:#fff}
+.bar{max-width:1040px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
+.brand{display:flex;gap:12px;align-items:center;font-size:24px;font-weight:700}.mark{width:42px;height:42px;border-radius:50%;background:var(--amber);display:grid;place-items:center;color:var(--navy);font-size:22px}
+.brand small{display:block;font-size:13px;font-weight:400;opacity:.8}
+.sz{font-size:16px;opacity:.9}.sz span{margin-left:14px;cursor:pointer}
+nav{background:#0d2547}nav div{max-width:1040px;margin:auto;padding:0 24px;display:flex;gap:6px}
+nav a{color:#cfe0f5;text-decoration:none;padding:14px 18px;font-size:17px}nav a.on{color:#fff;border-bottom:4px solid var(--amber)}
+.notice{background:#FFF3CD;border-bottom:1px solid #f0d98a;text-align:center;padding:10px;font-size:16px}
+main{max-width:1040px;margin:28px auto;padding:0 24px;min-height:62vh}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 2px 10px rgba(18,49,90,.06)}
+h1{margin:0 0 6px;font-size:32px}.sub{color:#51627d;margin:0 0 22px}
+.row{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}.stack{display:grid;gap:14px}
+.btn{font:inherit;font-weight:700;border:0;border-radius:12px;padding:16px 26px;cursor:pointer;background:var(--navy);color:#fff;font-size:19px;text-align:left}
+.btn.big{background:var(--navy);padding:22px 26px;font-size:22px}.btn.green{background:var(--green)}.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--line)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.svc div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;font-size:16px}
+label{display:block;font-weight:700;margin:6px 0}input{font:inherit;width:100%;padding:15px;border:2px solid var(--ink);border-radius:12px;font-size:22px}
+.tip{background:#FFF6DD;border-radius:12px;padding:14px 16px;margin-top:18px;font-size:16px}
+.amt{font-size:44px;font-weight:700;color:var(--green);margin:4px 0}.meta{color:#51627d}
+.hide{display:none}footer{text-align:center;color:#51627d;font-size:14px;padding:30px}
+@media(max-width:760px){.row,.svc{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="bar"><div class="brand"><div class="mark">⚡</div><div>Brightgrid Power<small>Electricity Distribution Company</small></div></div><div class="sz">Text size <span>A-</span><span>A</span><span><b>A+</b></span></div></div>
+<nav><div><a href="#">Home</a><a href="#">Services</a><a href="#" class="on">Quick Pay</a><a href="#">Complaints</a><a href="#">Login</a></div></nav></header>
+<div class="notice">Planned maintenance this Sunday, 10 AM to 2 PM, in some areas. <a href="#">See areas</a></div>
+<main>
+<section id="v1"><h1>Quick Pay</h1><p class="sub">Pay your electricity bill in a few steps. No login needed.</p>
+<div class="row"><div class="card stack"><button class="btn big" id="b1">View / Pay Bill</button><button class="btn alt">New Connection</button><button class="btn alt">Complaint</button></div>
+<div class="card"><b>Need to know</b><p class="meta">Keep your latest bill nearby. Your Service Number is printed at the top.</p></div></div>
+<h2 style="margin-top:30px">Other Services</h2>
+<div class="svc"><div>Tariff Details</div><div>Bill Calculator</div><div>Payment Options</div><div>Help &amp; Support</div></div></section>
+<section id="v2" class="hide"><div class="card"><h1>Enter your Service Number</h1><p class="sub">We will find your latest bill.</p>
+<label for="sn">Service Number</label><input id="sn" inputmode="numeric" placeholder="For example: 1234567890">
+<div class="tip"><b>Tip:</b> Your Service Number is usually 10 digits long.</div><br><button class="btn" id="b2">Continue</button></div></section>
+<section id="v3" class="hide"><div class="card"><h1>Your Latest Bill</h1><p class="meta">Bill Amount</p><div class="amt">₹1,234</div><p class="meta">Due Date: 25 May 2027</p>
+<div class="stack" style="max-width:420px;margin-top:18px"><button class="btn green" id="b3">Pay Now</button><button class="btn alt">Download Bill</button><button class="btn alt">View Previous Bills</button></div></div></section>
+<section id="v4" class="hide"><div class="card"><h1>Choose how to pay</h1><p class="sub">Amount to pay: ₹1,234</p>
+<div class="stack" style="max-width:420px"><button class="btn" id="b4">Pay with UPI</button><button class="btn alt">Pay with Card</button><button class="btn alt">Pay with Net Banking</button></div></div></section>
+<section id="v5" class="hide"><div class="card"><h1>Check and confirm</h1><p class="sub">Please check the details below.</p>
+<p class="meta">Service Number</p><p><b>1234567890</b></p><p class="meta">Amount</p><p><b>₹1,234 by UPI</b></p><button class="btn green" id="b5">Confirm Payment</button></div></section>
+<section id="v6" class="hide"><div class="card"><h1>Payment successful</h1><p class="sub">Thank you. Your payment of ₹1,234 was received.</p>
+<button class="btn" id="b6">Download Receipt</button><p id="rc" class="tip hide">Your receipt has been saved.</p></div></section>
+</main><footer>Brightgrid Power is a fictional company made for demonstrating a browser guide. No real payments happen here.</footer>
+<script>
+const go=n=>{for(let i=1;i<=6;i++)document.getElementById('v'+i).classList.toggle('hide',i!==n);scrollTo(0,0)};
+document.getElementById('b1').onclick=()=>go(2);document.getElementById('b2').onclick=()=>go(3);
+document.getElementById('b3').onclick=()=>go(4);document.getElementById('b4').onclick=()=>go(5);
+document.getElementById('b5').onclick=()=>go(6);
+document.getElementById('b6').onclick=()=>document.getElementById('rc').classList.remove('hide');
+</script></body></html>

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Guidly",
+  "version": "1.0.0",
+  "description": "Your digital guide: step-by-step help on any website, with voice in many languages.",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": { "default_title": "Guidly", "default_icon": { "48": "icons/icon48.png" } },
+  "icons": { "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["content.js"] }]
+}

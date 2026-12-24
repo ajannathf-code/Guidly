@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Guidly</title>
+<style>
+body{margin:0;padding:22px;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;background:#F7F5FF;color:#1B1B3A;font-size:18px}
+h1{margin:0 0 4px;font-size:26px;color:#6C4DF6} p{margin:0 0 14px}
+h3{margin:16px 0 8px;font-size:18px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;font-weight:700;font-size:17px;padding:11px 14px;border-radius:12px;border:2px solid #D9D2FF;background:#fff;color:#1B1B3A;cursor:pointer}
+button.on{background:#6C4DF6;color:#fff;border-color:#6C4DF6}
+button:focus-visible{outline:4px solid #F2A900;outline-offset:2px}
+#save{margin-top:20px;width:100%;background:#6C4DF6;color:#fff;border-color:#6C4DF6;font-size:20px;padding:15px}
+</style></head><body>
+<h1>Welcome to Guidly</h1>
+<p>Three quick choices. You can change them anytime in the settings.</p>
+<h3>Language</h3><div class="opts" id="lang"></div>
+<h3>Voice</h3><div class="opts" id="voice"><button data-v="female">Female</button><button data-v="male">Male</button></div>
+<h3>Speed</h3><div class="opts" id="speed"><button data-v="slow">Slow</button><button data-v="normal">Normal</button><button data-v="fast">Fast</button></div>
+<button id="save">Start</button>
+<script src="welcome.js"></script>
+</body></html>
